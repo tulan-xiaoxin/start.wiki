@@ -12,6 +12,8 @@ import random
 
 # 在python3.x中，StringIO已经在io模块中了，导入方法
 from io import BytesIO
+
+
 # ajax登录视图函数
 def login_ajax(request):
     return render(request, 'booktest/login_ajax.html')
